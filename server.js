@@ -7,7 +7,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 const TELEGRAM_TOKEN = "8855957532:AAEysqS9e7ELXxuRTx5WcPWqUsRMn_XKQ8k";
-const MY_USER_ID = "8901277428";
+const MY_USER_ID = "8921354677";
 
 app.get('/', (req, res) => {
   res.send('🚀 In-House OCR Bot Engine is Live!');
